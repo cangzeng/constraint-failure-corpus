@@ -84,3 +84,6 @@ Nothing here is authored by the registrar beyond selection and tiering.
 Candidate rows (ROW-2026-0023 .. 0030) ship in rows/ — push to the ledger when ready.
 All carry refutation_shape and budget tuples. Tier-1 rows are designed to be closed by
 external actors with desktop compute; Tier-3 rows are moons with instantiated budgets.
+The agent-facing rendering of eight shelf cells is in AGENT-FACING.md (AF-01..AF-08):
+numbers first, failure branch pays, verifier is a command, refutation_shape lifted from
+the volumes' own forbidden-inference tables.

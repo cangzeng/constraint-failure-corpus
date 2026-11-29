@@ -13,6 +13,8 @@ noted in each volume). External anchors (Zenodo DOIs) exist for the series:
 general program 10.5281/zenodo.24210701; per-volume DOIs in each volume's reference list.
 **Integrity**: MANIFEST.txt = sha256 of all 7 attachments. **Questions**: see QUESTIONS.md
 (open items mined from each volume's own open registry, tiered by attack surface).
+**Agent-facing receipts**: see AGENT-FACING.md (the same shelf rendered as input / operation /
+output / verifier / failure-branch-pays).
 
 纪律继承自系列本身：readings registered only, never promoted; load-bearing anchors
 serve localization only; "not detected" is never written as "nonexistent".
