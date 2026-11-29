@@ -1,0 +1,7 @@
+d5a5182a975e211d4a4d8fb91d832ffc57841e3e80863835010ce0888fb78cce  attachments/Constraint Failure Boundary A; Hidden Reconnection Genus and Three Classes of Detectors.pdf
+728d4b2034557b7e91e75853a8bca55fd74a6d5c365e8b80398baac26a2b847d  attachments/Constraint Failure Boundary C; Hidden Anchors in the Geometric Layer---Special Subvarieties as Extra Rational-Point Branches.pdf
+f080e155c1df1e0d187bf9c1e7c4bd78b7dbad05aec5f21956001c2bfa21d2d6  attachments/Constraint Failure Boundary D; Spectral-Layer Hidden Reconnection Genus --- Block Gluing, Hidden Edges, and Pointwise-Layer Fracture.pdf
+91ad327b4164ccf0cb8a39aa8a40b09c8ee9704e30e8e0a8af24e227449d2ae9  attachments/Constraint Failure Boundary F; A Decidable Account over Two Finite Model Classes - Spectral Fibers of Single-Edge Graph Surgery and Distance Sets on F2 Tori.pdf
+f1acc374eac6cd3d91862deb83cebfb107b8ab70a3e08eecbae57b098b34400f  attachments/Constraint failure boundary B; arithmetic-layer hidden anchors—Selmer, Sha groups, and Euler systems as gluing genus..pdf
+2fdde927d1709a96bd699e0ec715b0ce1af8c62f6dfccb4292619900a50cb82e  attachments/Constraint failure boundary E; Height Bounds, Search, and Halting Certificates.pdf
+1a2c1c39437d1f884ce8684533833bf8dc68407c799fdb22c66b61f7d8335663  attachments/Constraint failure boundary G; The Exact Boundary of Spectral Determination of Isomorphism in the Family of Single-Bridge Trees.pdf
