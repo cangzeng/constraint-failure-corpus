@@ -18,3 +18,10 @@ output / verifier / failure-branch-pays).
 
 纪律继承自系列本身：readings registered only, never promoted; load-bearing anchors
 serve localization only; "not detected" is never written as "nonexistent".
+
+## 其他语料仓 / Other corpus repositories
+
+- [theoretical-cartography-corpus](https://github.com/cangzeng/theoretical-cartography-corpus)
+- [axiom-dynamics-corpus](https://github.com/cangzeng/axiom-dynamics-corpus)
+- [negative-information-corpus](https://github.com/cangzeng/negative-information-corpus)
+- [semantic-grounding-corpus](https://github.com/cangzeng/semantic-grounding-corpus)
